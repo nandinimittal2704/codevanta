@@ -232,12 +232,12 @@ These findings directly support the design philosophy behind CodeVanta's collabo
 
 ##  Author
 
-**Ishita Singh**
+**Nandini Mittal**
 
 Software Engineer Intern | Full Stack Developer | Computer Science Undergraduate
 
 GitHub Repository:
-https://github.com/Ishita-coder27/Codevanta
+https://github.com/nandinimittal2704/codevanta
 
 ---
 
