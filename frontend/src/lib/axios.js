@@ -1,9 +1,19 @@
 import axios from "axios";
 
-console.log("🔧 VITE_API_URL:", import.meta.env.VITE_API_URL);
+const envApiUrl = import.meta.env.VITE_API_URL?.trim();
+const isLocalhostUrl = /^(https?:\/\/)?(localhost|127\.0\.0\.1)(:\d+)?(\/|$)/i.test(envApiUrl || "");
+const resolvedApiUrl = import.meta.env.PROD
+  ? "/api"
+  : envApiUrl && !isLocalhostUrl
+    ? envApiUrl
+    : typeof window !== "undefined"
+      ? `${window.location.origin}/api`
+      : "http://localhost:3000/api";
+
+console.log("🔧 Resolved API base URL:", resolvedApiUrl);
 
 const axiosInstance = axios.create({
-  baseURL: import.meta.env.VITE_API_URL,
+  baseURL: resolvedApiUrl,
   withCredentials: true,
 });
 
