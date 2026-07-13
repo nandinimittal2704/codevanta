@@ -6,7 +6,7 @@
     "dev": "nodemon src/server.js",
     "start": "node src/server.js",
     "seed:problems": "node src/scripts/seedProblems.js",
-    "seed:15": "node src/scripts/seed15Problems.js",
+    "seed:15": "node src/scripts/seed15.js",
     "seed:250": "node src/scripts/seed250.js"
   },
   "type": "module",
